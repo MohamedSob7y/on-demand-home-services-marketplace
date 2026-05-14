@@ -165,4 +165,4 @@ SELECT * FROM notifications;
 Postman Collection
 
 A complete Postman collection is available in the postman folder.
-Demo video link: 
+Demo video link: https://drive.google.com/file/d/1kuqvt-knQw5eH96Mf1FK6D9CA7nMKsvI/view?usp=sharing
