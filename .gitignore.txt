@@ -1,0 +1,27 @@
+# Maven build folders
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Compiled files
+*.class
+
+# Temporary files
+*.tmp

@@ -1,0 +1,9 @@
+docker run -d --name rabbitmq -p 5672:5672 -p 15672:15672 rabbitmq:3-management
+
+docker run -d --name user-db -p 3310:3306 -e MYSQL_ROOT_PASSWORD=root -e MYSQL_DATABASE=user_db mysql:8
+
+docker run -d --name catalog-db -p 3307:3306 -e MYSQL_ROOT_PASSWORD=root -e MYSQL_DATABASE=catalog_db mysql:8
+
+docker run -d --name booking-db -p 3308:3306 -e MYSQL_ROOT_PASSWORD=root -e MYSQL_DATABASE=booking_db mysql:8
+
+docker run -d --name notification-db -p 3309:3306 -e MYSQL_ROOT_PASSWORD=root -e MYSQL_DATABASE=notification_db mysql:8
